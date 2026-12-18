@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유홍주 | AI 서비스 · 클라우드 인프라 개발자</title>
+<meta name="description" content="AI 서비스 · 클라우드 인프라 개발자 유홍주의 이력서">
+<style>
+:root{--bg:#fafaf8;--card:#fff;--ink:#1c1c1a;--mute:#6b6b66;--line:#e6e5df;--accent:#2f5d50;--accent-soft:#e8f0ed}
+@media(prefers-color-scheme:dark){:root{--bg:#161715;--card:#1e1f1d;--ink:#ecebe6;--mute:#9a9992;--line:#2e2f2c;--accent:#7fb8a4;--accent-soft:#233029}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:64px 0 36px;border-bottom:1px solid var(--line)}
+h1{font-size:2.2rem;margin:0 0 4px;letter-spacing:-.02em}
+.role{color:var(--accent);font-weight:600;margin:0 0 16px}
+.tag{max-width:620px;color:var(--mute);margin:0 0 20px}
+.links a{display:inline-block;margin-right:16px;font-weight:500}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding:12px 20px;white-space:nowrap}
+nav a{color:var(--mute);font-size:.92rem}
+section{padding:40px 0 8px}
+h2{font-size:1.25rem;margin:0 0 18px;padding-bottom:8px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline}
+h2 small{font-weight:400;color:var(--mute);font-size:.8rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+.card h3{margin:0 0 2px;font-size:1.08rem}
+.meta{color:var(--mute);font-size:.88rem;margin:0 0 10px}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:1px 10px;font-size:.78rem;font-weight:600;margin-left:6px;vertical-align:middle}
+ul{margin:8px 0;padding-left:20px}li{margin:4px 0}
+.row{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row b{font-weight:600}.row span{color:var(--mute);font-size:.95rem}
+.row .when{color:var(--mute);font-size:.88rem;grid-column:2}
+details{border-top:1px solid var(--line);padding:10px 0}
+details summary{cursor:pointer;font-weight:600;font-size:.95rem}
+details dl{margin:8px 0 0;display:grid;grid-template-columns:48px 1fr;gap:4px 10px;font-size:.93rem}
+details dt{color:var(--accent);font-weight:600}details dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.chips span{border:1px solid var(--line);border-radius:6px;padding:1px 8px;font-size:.8rem;color:var(--mute)}
+.cl h3{font-size:1rem;margin:18px 0 4px;color:var(--accent)}.cl p{margin:0}
+footer{padding:40px 0 60px;color:var(--mute);font-size:.85rem;text-align:center}
+@media(max-width:600px){h1{font-size:1.8rem}.row{grid-template-columns:1fr}.row .when{grid-column:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>유홍주</h1>
+  <p class="role">AI 서비스 · 클라우드 인프라 개발자</p>
+  <p class="tag">서비스를 만드는 것을 넘어, 안정적으로 운영될 수 있는 구조까지 고민하는 개발자입니다. AI 기능의 안전성·비용·성능을 수치로 검증하며 개선합니다.</p>
+  <div class="links">
+    <a href="mailto:hojenn24@gmail.com">hojenn24@gmail.com</a>
+    <a href="https://github.com/hojenn24">GitHub</a>
+    <a href="%EC%9C%A0%ED%99%8D%EC%A3%BC_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf">포트폴리오 (PDF)</a>
+  </div>
+</div></header>
+
+<nav><div class="wrap">
+  <a href="#skills">핵심역량</a><a href="#projects">프로젝트</a><a href="#stack">기술스택</a><a href="#edu">교육·학력</a><a href="#awards">수상·자격</a><a href="#portfolio">포트폴리오</a><a href="#cover">자기소개</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="skills"><h2>핵심역량 <small>Core Competencies</small></h2>
+<div class="card">
+  <div class="row"><b>Agent 설계 · 안전장치</b><span>읽기 도구만 쓰는 탭 에이전트, 쓰기는 서명 토큰(10분·1회용) 제안 → 앱 확인. 권한은 서버가 결정. 합성 평가셋으로 실패를 코드·사례·모델로 분류</span></div>
+  <div class="row"><b>RAG 챗봇 비용·지연 절감</b><span>Redis 캐시 + 임베딩·규칙 필터로 캐시 히트 시 6단계 생략, 검색 0건이면 LLM 호출 0회</span></div>
+  <div class="row"><b>Agent 평가</b><span>정산 66+공통 8사례×3회 221/222 통과, 검색 recall@3 0.45 → 0.79 (33문항, 합성 329조각, 과적합 가능성 있음)</span></div>
+  <div class="row"><b>AI 서비스 인프라</b><span>DB 비노출 VPC·PrivateLink, Secret Manager 분리, NAT 인스턴스 비용 절감, Webhook 배포, HPA 부하 검증</span></div>
+  <div class="row"><b>K8s 모니터링 · Auto Scaling</b><span>Prometheus · Grafana · HPA · k6 → Pod 2→5 Scale-out, 장애 재스케줄 10~25초</span></div>
+  <div class="row"><b>CI/CD · GitOps</b><span>Jenkins · ArgoCD · GitHub Actions → 배포 20초→11초, 배포 감지 최대 3분→Webhook 즉시</span></div>
+</div></section>
+
+<section id="projects"><h2>프로젝트 <small>Projects</small></h2>
+
+<div class="card">
+  <h3>01 · Gabee · 가족 비서 앱 <span class="badge">Team 5</span></h3>
+  <p class="meta">2026.10.12 – 현재 · 정산 탭 에이전트 설계·평가, 위치 에이전트(베타), 배포 문제 해결·Cloudflare 연결</p>
+  <p>가족의 일정·소통을 AI 비서와 함께 관리하는 앱. 합성 평가셋으로 검색 품질과 실패 원인을 개선했습니다.</p>
+  <ul>
+    <li><b>정산 에이전트</b>: 메인은 DB 비접근, 탭 에이전트는 읽기 도구만, 쓰기는 서명 토큰 제안 → 앱 확인 카드로 분리</li>
+    <li><b>위치 질의 에이전트(베타)</b>: 권한은 서버가 결정하고, AI에는 좌표 없는 문장만 전달</li>
+  </ul>
+  <details><summary>GPS 오차로 튀는 경로 개선</summary><dl><dt>문제</dt><dd>가지 않은 곳(최대 1,736m 밖)으로 경로가 튀고 머문 곳이 끊겨 보임</dd><dt>해결</dt><dd>정확도 100 이상 점(DB의 약 9%) 제외, 제자리 흔들림 점 제거, 같은 규칙을 머무름 판정에도 적용</dd><dt>결과</dt><dd>가짜 이동 2개 소멸, 끊긴 머무름이 하나로 합쳐짐</dd></dl></details>
+  <details><summary>필터 결합으로 검색 정답 순위 개선</summary><dl><dt>문제</dt><dd>벡터 검색만으로 recall@3이 0.45 (평가 질문 33개)</dd><dt>해결</dt><dd>사람·날짜·시각·종류 필터와 벡터 검색 결합, hybrid(벡터 + 2글자 겹침)도 변수별 비교</dd><dt>결과</dt><dd>recall@3 0.45→0.79, MRR 0.39→0.71, 권한 누수 0건. 규칙을 같은 질문으로 다듬어 과적합 가능. 별도 생성 질문 150개에서는 0.38→0.71</dd></dl></details>
+  <details><summary>평가 실패를 사례·모델 문제로 분류</summary><dl><dt>문제</dt><dd>평가 실패 원인이 채점 사례 설정인지 모델인지 구분되지 않음</dd><dt>해결</dt><dd>실패마다 코드·사례·모델로 분류, 사례 4건 수정, 모델 문제 1건은 프롬프트 개선</dd><dt>결과</dt><dd>합성 66+공통 8사례×3회 221/222 통과</dd></dl></details>
+  <details><summary>Cloud Run 배포 실패 · 로그인 503 해결</summary><dl><dt>문제</dt><dd>Secret 연결 오류, 접근 권한 없음, JWT_SECRET 누락으로 로그인 503</dd><dt>해결</dt><dd>로그를 원인별로 나눠 환경변수는 yaml, 비밀은 Secret Manager로 분리하고 권한 부여</dd><dt>결과</dt><dd>리비전 00010 배포 성공, 점검 체크리스트로 문서화. 서울 리전 도메인 매핑 미지원은 Cloudflare Worker 중계로 우회</dd></dl></details>
+  <div class="chips"><span>Python</span><span>FastAPI</span><span>Supabase(pgvector)</span><span>Claude API</span><span>GCP Cloud Run</span><span>Secret Manager</span><span>Cloudflare Workers</span></div>
+</div>
+
+<div class="card">
+  <h3>02 · 팝업스토어 중개 플랫폼 AI 서비스 <span class="badge">더존클라우드 장려상</span></h3>
+  <p class="meta">2026.06.29 – 08.19 · Team 5 · RAG 챗봇 API, 가드레일·출력 검증, AI 추천·요약, VPC·NAT 네트워크, Jenkins + ArgoCD 배포</p>
+  <p>팝업스토어 탐색부터 예약까지 제공하는 플랫폼에 RAG 챗봇·추천·요약·이상징후 챗봇을 구현했습니다. DB를 외부에 노출하지 않는 VPC·NAT 구성과 배포 파이프라인을 맡았습니다.</p>
+  <details><summary>LLM 호출 줄여 응답 속도·비용 개선</summary><dl><dt>문제</dt><dd>LLM을 여러 번 호출해 응답이 느리고 요청당 비용이 큼</dd><dt>해결</dt><dd>SHA-256 키 Redis 캐시(TTL 1시간) + 임베딩 유사도·규칙 기반 검색조건 추출</dd><dt>결과</dt><dd>캐시 히트 시 6단계 생략, 검색 0건은 LLM 호출 0회</dd></dl></details>
+  <details><summary>MongoDB 비노출을 위한 VPC 서브넷 설계</summary><dl><dt>문제</dt><dd>MongoDB가 VPC 내부 EC2로 이전돼 온프레미스 K8s에서 접속 불가, 외부에 열면 보안 위험</dd><dt>해결</dt><dd>MongoDB와 챗봇 Lambda를 private subnet에 배치, public subnet의 NAT 인스턴스로 외부 LLM 호출 경로 구성, Bedrock은 PrivateLink 호출</dd><dt>결과</dt><dd>DB 외부 비노출 유지, 정상 응답(HTTP 200, 팝업 3건) 확인</dd></dl></details>
+  <details><summary>NAT Gateway를 NAT 인스턴스로 교체</summary><dl><dt>문제</dt><dd>NAT Gateway는 켜두기만 해도 요금이 발생, 데모 단계에서는 고정비 부담</dd><dt>해결</dt><dd>t3.nano NAT 인스턴스(IP 포워딩 + iptables MASQUERADE)로 변경</dd><dt>결과</dt><dd>고정 요금 월 약 $42 → 약 $5 (서울 요금표 기준 계산)</dd></dl></details>
+  <details><summary>Lambda → OpenAI 25초 타임아웃 해결</summary><dl><dt>문제</dt><dd>VPC Lambda ENI에는 퍼블릭 IP가 없어 IGW 경로로 외부 접속 불가, NAT와 같은 서브넷에 두면 라우팅 순환</dd><dt>해결</dt><dd>Lambda를 NAT로 라우팅되는 private subnet에 재배치, MASQUERADE 인터페이스를 eth0→ens5로 수정해 카운터로 검증</dd><dt>결과</dt><dd>외부 API 호출 정상화</dd></dl></details>
+  <details><summary>ArgoCD 배포 감지 지연 개선</summary><dl><dt>문제</dt><dd>기본 폴링 주기(3분)로 배포 반영이 최대 3분 늦음</dd><dt>해결</dt><dd>GitHub Webhook 연동</dd><dt>결과</dt><dd>push 즉시 동기화</dd></dl></details>
+  <div class="chips"><span>Python</span><span>FastAPI</span><span>AWS Bedrock</span><span>OpenAI API</span><span>MongoDB</span><span>Redis</span><span>Kubernetes</span><span>ArgoCD</span><span>Lambda·SAM</span></div>
+</div>
+
+<div class="card">
+  <h3>03 · Kubernetes 모니터링 · 부하 테스트 <span class="badge">Team 4</span></h3>
+  <p class="meta">2026.05.21 – 06.17 · kube-prometheus-stack(Helm), Metrics Server, HPA, k6 부하 테스트</p>
+  <p>Prometheus·Grafana로 클러스터 리소스를 가시화하고, k6로 HPA의 Pod 2→5 Scale-out과 노드 장애 재스케줄(10~25초)을 검증했습니다.</p>
+  <details><summary>Metrics Server x509 오류 원인 추적</summary><dl><dt>문제</dt><dd>kubectl top이 "Metrics API not available"로 실패</dd><dt>해결</dt><dd>로그에서 Kubelet 인증서의 IP SAN 누락을 특정, --kubelet-insecure-tls 패치(테스트 환경)</dd><dt>결과</dt><dd>kubectl top 정상 동작, HPA·Grafana 연동 기반 확보</dd></dl></details>
+  <details><summary>HPA 충돌 정리와 OOM 방지</summary><dl><dt>문제</dt><dd>같은 Deployment에 HPA가 중복되어 CPU 값이 &lt;unknown&gt;, 부하 중 OOM 발생</dd><dt>해결</dt><dd>중복 HPA 삭제 후 단일 HPA(2~5개, CPU 50%), limits 512Mi + LimitRange 적용</dd><dt>결과</dt><dd>Pod 2→5 Scale-out 검증, 노드 장애 시 10~25초 내 재스케줄</dd></dl></details>
+  <div class="chips"><span>Kubernetes</span><span>Helm</span><span>Prometheus</span><span>Grafana</span><span>Metrics Server</span><span>k6</span></div>
+</div>
+
+<div class="card">
+  <h3>사이드 프로젝트 <small style="font-weight:400;color:var(--mute)">Pilot</small></h3>
+  <div class="row"><b>Docker CI/CD</b><span>GitHub Actions·Harbor·Docker Swarm 파이프라인. Self-hosted Runner로 사설 Harbor 접근 문제를 풀어 배포 20초→11초</span><span class="when">2026.04 · 팀 4명</span></div>
+  <div class="row"><b>Karpenter</b><span>EKS 환경에서 Karpenter 구조 분석, CI/CD가 VPN·private subnet으로 VPC에 접근하도록 구성</span><span class="when">2026.06 · 팀 3명</span></div>
+  <div class="row"><b>Steam DB 설계</b><span>정형 데이터는 MariaDB, 가변 데이터는 MongoDB로 나눈 하이브리드 구조로 조회 개선</span><span class="when">2026.03 · 팀 2명</span></div>
+  <div class="row"><b>Linux DNS · SMTP</b><span>BIND 정·역방향 Zone, Postfix·Dovecot 메일 서버 구성 및 송수신 검증</span><span class="when">2026.03 · 팀 3명</span></div>
+  <div class="row"><b>버스 끼임 방지</b><span>기사 단말 UI와 GPS 연동, 여러 장치 상태를 한 화면에 표시 (ICT 캡스톤디자인 대상)</span><span class="when">2021 · 캡스톤</span></div>
+</div>
+</section>
+
+<section id="stack"><h2>기술스택 <small>Tech Stack</small></h2>
+<div class="card">
+  <div class="row"><b>LLM / Agent</b><span>Claude(AWS Bedrock·API), OpenAI API, RAG, 도구 호출 에이전트, 가드레일</span></div>
+  <div class="row"><b>AWS Cloud</b><span>EKS, Lambda, SNS, SAM, API Gateway, Bedrock, EC2, VPC, ECR, Route 53, WAF, ALB (+ GCP Cloud Run)</span></div>
+  <div class="row"><b>Orchestration</b><span>Docker Swarm, Kubernetes, Helm</span></div>
+  <div class="row"><b>CI/CD</b><span>GitHub Actions, Jenkins, ArgoCD</span></div>
+  <div class="row"><b>Monitoring &amp; Test</b><span>Prometheus, Grafana, Metrics Server, k6</span></div>
+  <div class="row"><b>Database</b><span>MySQL, MongoDB, PostgreSQL(pgvector), Redis</span></div>
+  <div class="row"><b>Programming</b><span>Python, C, Linux shell script</span></div>
+  <div class="row"><b>OS</b><span>Rocky 9.4, Ubuntu 24.04 (VM)</span></div>
+  <div class="row"><b>Repository &amp; Registry</b><span>GitLab, GitHub, Harbor, Docker Hub</span></div>
+</div></section>
+
+<section id="edu"><h2>교육 · 학력 <small>Education</small></h2>
+<div class="card">
+  <div class="row"><b>심화 생성형 AI활용 인재양성과정 (조별멘토)</b><span>Gabee 팀 프로젝트. 정산·위치 에이전트 설계, 합성 평가셋으로 검색 품질·실패 원인 개선</span><span class="when">2026.10.10 – 2026.12.07</span></div>
+  <div class="row"><b>더존비즈온 클라우드 DX Academy 6기</b><span>Linux · DB · Python · Docker · Kubernetes · AWS. 팀 프로젝트 6건, 최종 프로젝트 장려상</span><span class="when">2026.02 – 2026.08</span></div>
+  <div class="row"><b>KG IT뱅크</b><span>네트워크 · Linux/Windows Server · 디지털 포렌식</span><span class="when">2021.01 – 2021.08</span></div>
+  <div class="row"><b>학점은행제 컴퓨터공학</b><span>학사 · 4년제 학력 인정</span><span class="when">2022.06 – 2022.12</span></div>
+  <div class="row"><b>국제대학교 컴퓨터공학과</b><span>졸업 · 학점 4.3</span><span class="when">2019.03 – 2022.02</span></div>
+</div></section>
+
+<section id="awards"><h2>수상 · 자격증 <small>Awards &amp; Certifications</small></h2>
+<div class="card">
+  <div class="row"><b>최종 프로젝트 장려상</b><span>DX Academy · RAG 챗봇·추천·요약·이상징후 챗봇 4종 AI 서비스</span><span class="when">2026.08</span></div>
+  <div class="row"><b>혁신상 · 창업 아이디어 경진대회</b><span>버스 끼임사고 방지</span><span class="when">2021.12</span></div>
+  <div class="row"><b>ICT 캡스톤디자인 대상</b><span>버스 끼임사고 방지</span><span class="when">2021.11</span></div>
+  <div class="row"><b>네트워크관리사 2급</b><span></span><span class="when">2022.10</span></div>
+</div></section>
+
+<section id="portfolio"><h2>포트폴리오 <small>Portfolio</small></h2>
+<div class="card"><p style="margin:0 0 10px">프로젝트별 아키텍처, 트러블슈팅, 평가 결과를 정리한 30쪽 분량의 포트폴리오입니다.</p><a href="%EC%9C%A0%ED%99%8D%EC%A3%BC_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf"><b>포트폴리오 PDF 열기 →</b></a></div></section>
+
+<section id="cover" class="cl"><h2>자기소개 <small>Cover Letter</small></h2>
+<div class="card">
+  <h3>문제의 본질을 정의하고 근본 원인을 해결하는 역량</h3>
+  <p>장애가 생기면 해결책을 적용하기에 앞서 로그와 지표로 근본 원인을 먼저 특정합니다. Metrics Server x509 오류는 로그 분석으로 인증서 문제임을 밝혔고, Lambda 외부 호출 타임아웃은 라우팅 구조를 분석해 해소했습니다. 해결이 지연되는 사안은 확인한 내용을 근거로 팀에 즉시 공유하고 역할을 분담해 대응했습니다.</p>
+  <h3>AI 서비스 인프라 설계·배포·운영 최적화 경험</h3>
+  <p>팝업스토어 중개 플랫폼 팀 프로젝트에서 RAG 챗봇·추천·요약 API, DB 비노출 VPC·NAT 네트워크, Jenkins·ArgoCD 배포 파이프라인을 담당해 더존클라우드 장려상을 받았습니다. Redis 캐시로 응답 지연을 줄였고, NAT Gateway를 NAT 인스턴스로 교체해 고정비를 월 약 $42에서 $5로 낮췄습니다. 현재 Gabee 프로젝트에서는 합성 평가셋 기반으로 검색 recall@3을 0.45에서 0.79로 개선했습니다.</p>
+  <h3>입사 후 기여 방향</h3>
+  <p>AI 기능이 실서비스 환경에서 안정적으로 동작하도록 백엔드와 인프라를 아우르는 개발자로 성장하겠습니다. 원인을 신속히 특정해 팀과 공유하고, 지연·비용·보안을 정량 지표로 검증하며 개선해 서비스 품질과 개발 생산성을 높이겠습니다.</p>
+</div></section>
+
+</main>
+<footer>© 2026 유홍주 · <a href="https://github.com/hojenn24">github.com/hojenn24</a></footer>
+</body>
+</html>
